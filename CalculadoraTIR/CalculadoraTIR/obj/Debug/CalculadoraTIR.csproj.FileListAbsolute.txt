@@ -1,0 +1,7 @@
+C:\Users\emanu\OneDrive\Desktop\UNIFRANZ ING EN SISTEMAS\SIS14235680 2SEMESTRE\Algebra II\Proyecto de fin de semestre\CalculadoraTIR\CalculadoraTIR\bin\Debug\CalculadoraTIR.exe.config
+C:\Users\emanu\OneDrive\Desktop\UNIFRANZ ING EN SISTEMAS\SIS14235680 2SEMESTRE\Algebra II\Proyecto de fin de semestre\CalculadoraTIR\CalculadoraTIR\bin\Debug\CalculadoraTIR.exe
+C:\Users\emanu\OneDrive\Desktop\UNIFRANZ ING EN SISTEMAS\SIS14235680 2SEMESTRE\Algebra II\Proyecto de fin de semestre\CalculadoraTIR\CalculadoraTIR\bin\Debug\CalculadoraTIR.pdb
+C:\Users\emanu\OneDrive\Desktop\UNIFRANZ ING EN SISTEMAS\SIS14235680 2SEMESTRE\Algebra II\Proyecto de fin de semestre\CalculadoraTIR\CalculadoraTIR\obj\Debug\CalculadoraTIR.csproj.AssemblyReference.cache
+C:\Users\emanu\OneDrive\Desktop\UNIFRANZ ING EN SISTEMAS\SIS14235680 2SEMESTRE\Algebra II\Proyecto de fin de semestre\CalculadoraTIR\CalculadoraTIR\obj\Debug\CalculadoraTIR.csproj.CoreCompileInputs.cache
+C:\Users\emanu\OneDrive\Desktop\UNIFRANZ ING EN SISTEMAS\SIS14235680 2SEMESTRE\Algebra II\Proyecto de fin de semestre\CalculadoraTIR\CalculadoraTIR\obj\Debug\CalculadoraTIR.exe
+C:\Users\emanu\OneDrive\Desktop\UNIFRANZ ING EN SISTEMAS\SIS14235680 2SEMESTRE\Algebra II\Proyecto de fin de semestre\CalculadoraTIR\CalculadoraTIR\obj\Debug\CalculadoraTIR.pdb
